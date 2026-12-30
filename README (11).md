@@ -155,7 +155,7 @@ The project compares the performance of **KNN**, **Support Vector Machine (SVM)*
 
 ## 👩‍💻 Author
 
-**Khushi Nagar**
+**Sujit Sarvaiya**
 
 Master of Computer Applications (MCA)
 
